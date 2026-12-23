@@ -1,0 +1,33 @@
+{
+  "train": {
+    "model": "MMCIG",
+    "data_root": "../../../DataSet/predataset",
+    "save_dir": "./model",
+    "graph_type": "Graph_MMCIG_V2",
+    "repeat": 3,
+    "fold": 0,
+    "epochs": 800,
+    "batch_size": 64,
+    "num_workers": 4,
+    "early_stop_epoch": 100,
+    "dis_threshold": 5.0,
+    "coarse_dis_threshold": 8.0,
+    "protein_spatial_radius": 5.0,
+    "protein_spatial_topk": null,
+    "use_protein_spatial_edges": true,
+    "coarse_use_protein_spatial": false,
+    "hidden_dim": 256,
+    "layer_num": 4,
+    "num_heads": 8,
+    "num_dist_rbf_intra": 32,
+    "num_dist_rbf_inter": 32,
+    "cutoff_intra": 5.0,
+    "cutoff_inter": 5.0,
+    "lr": 0.0005,
+    "weight_decay": 0.000001,
+    "save_model": true,
+    "create": false,
+    "mark": null,
+    "device": null
+  }
+}
